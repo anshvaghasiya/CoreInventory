@@ -142,12 +142,24 @@ This generates **2 years of realistic inventory data** including 50 products, 4 
 
 ### Dashboard
 The landing page shows a comprehensive snapshot of inventory operations with interactive charts and dynamic filters.
+![Dashboard](screenshots/dashboard.png)
+
+### Dark Mode
+Beautiful dark theme across all pages.
+![Dark Mode](screenshots/dark_mode.png)
 
 ### Products
 Full product management with search, categories, and detailed product views.
+![Products](screenshots/products.png)
+
+### Stock & Receipts
+Real-time stock tracking and incoming vendor receipts.
+![Stock](screenshots/stock.png)
+![Receipts](screenshots/receipts.png)
 
 ### AI Assistant
 Chat with the AI to check stock, get summaries, find low-stock items, and create operations using natural language.
+![AI Assistant](screenshots/ai_assistant.png)
 
 ---
 
