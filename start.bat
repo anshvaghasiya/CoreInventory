@@ -25,9 +25,10 @@ if not exist "node_modules" (
 
 :: Run seed if database doesn't exist
 cd /d "%~dp0backend"
-if not exist "..\coreinventory.db" (
+if not exist "coreinventory.db" (
     echo [1/3] Setting up database + sample data...
-    node seed.js
+    node setup.js
+    node seed-data.js
     echo.
 ) else (
     echo [1/3] Database already exists, skipping setup.

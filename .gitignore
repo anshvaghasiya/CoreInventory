@@ -44,3 +44,6 @@ pdf_content.txt
 
 # PDFs (problem statements / docs not part of source)
 *.pdf
+
+# Executables
+*.exe
